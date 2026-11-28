@@ -1,19 +1,11 @@
-package com.maxigimenez.nodes.core.ui.theme
+package com.maxigimenez.nodes.core.designsystem.theme
 
 import androidx.compose.ui.graphics.Color
-
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
-
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
 
 val ElegantViolet10 = Color(0xFF141A50)
 val ElegantViolet20 = Color(0xFF2B2E64)
 val ElegantViolet30 = Color(0xFF42457B)
-val ElegantViolet40 = Color(0xFF4C518B) // Ajustado para contraste 5.5:1
+val ElegantViolet40 = Color(0xFF4C518B)
 val ElegantViolet80 = Color(0xFFC4C6FF)
 val ElegantViolet90 = Color(0xFFE2E0FF)
 
@@ -42,14 +34,14 @@ val LightOnErrorContainer = Color(0xFF410E0B)
 
 val LightBackground = Color(0xFFF0F1F9)
 val LightSurface = Color(0xFFFFFFFF)
-val LightOnSurface = Color(0xFF1A1B22)   
+val LightOnSurface = Color(0xFF1A1B22)
 val LightSurfaceVariant = Color(0xFFE2E1EC)
 val LightOnSurfaceVariant = Color(0xFF3F4048)
 val LightOutline = Color(0xFF757680)
 
 val DarkBackground = Color(0xFF0F1016)
-val DarkSurface = Color(0xFF1A1B22)      
-val DarkOnSurface = Color(0xFFE3E2E9)    
+val DarkSurface = Color(0xFF1A1B22)
+val DarkOnSurface = Color(0xFFE3E2E9)
 val DarkSurfaceVariant = Color(0xFF45464F)
 val DarkOnSurfaceVariant = Color(0xFFC6C5D0)
 val DarkOutline = Color(0xFF8F909A)
