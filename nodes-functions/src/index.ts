@@ -22,9 +22,16 @@ export const sendChatNotification = onDocumentCreated(
 
     let notificationBody: string;
     switch (entryType) {
-    case "MESSAGE":
-      notificationBody = newMessage.value || "Nuevo mensaje";
+    case "MESSAGE": {
+      const noteTitle = (newMessage.title || "").trim();
+      const noteBody = (newMessage.value || "").trim();
+      if (noteTitle && noteBody) {
+        notificationBody = `${noteTitle}: ${noteBody}`;
+      } else {
+        notificationBody = noteTitle || noteBody || "Nueva nota";
+      }
       break;
+    }
     case "CHECK_LIST":
       notificationBody = "Se agregó una nueva lista de tareas";
       break;
@@ -109,7 +116,7 @@ export const deleteUserAccount = onCall(async (request) => {
       const workspaceData = doc.data();
 
       if (workspaceData.ownerId === uid) {
-        // Firestore no elimina subcolecciones en cascada; requiere borrado explícito de 'entries'
+        // Firestore no elimina subcolecciones en cascada
         const entriesSnapshot = await doc.ref.collection("entries").get();
         const deletePromises = entriesSnapshot.docs
           .map((entry) => entry.ref.delete());
@@ -117,11 +124,17 @@ export const deleteUserAccount = onCall(async (request) => {
 
         await doc.ref.delete();
 
-        // Ignorar fallos de Storage si el prefijo de imágenes no existe
-        await bucket.deleteFiles({prefix: `node_pictures/${workspaceId}/`})
-          .catch(() => console.log(
-            "Directorio vacío o inexistente en Storage"
-          ));
+        // Ignorar fallos de Storage si los prefijos de imágenes no existen
+        await Promise.all([
+          bucket.deleteFiles({prefix: `node_pictures/${workspaceId}/`})
+            .catch(() => console.log(
+              "Directorio de fotos vacío o inexistente en Storage"
+            )),
+          bucket.deleteFiles({prefix: `nodes/${workspaceId}/`})
+            .catch(() => console.log(
+              "Directorio de entradas vacío o inexistente en Storage"
+            )),
+        ]);
       } else {
         await doc.ref.update({
           members: admin.firestore.FieldValue.arrayRemove(uid),
