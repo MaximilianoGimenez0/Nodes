@@ -4,8 +4,10 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
-
-    id("com.google.gms.google-services")
+    alias(libs.plugins.kotlin.serialization)
+    alias(libs.plugins.ksp)
+    alias(libs.plugins.hilt.android)
+    alias(libs.plugins.google.services)
 }
 
 val localProperties = Properties()
@@ -48,8 +50,16 @@ android {
         manifestPlaceholders["appVersion"] = appVersionName
         manifestPlaceholders["appVersionCode"] = appVersionCode
 
-        buildConfigField("String", "TERMS_URL", "\"${localProperties.getProperty("TERMS_URL", "https://nodes-web.maxigimenez.com.ar/eula")}\"")
-        buildConfigField("String", "PASSWORD_RESET_URL", "\"${localProperties.getProperty("PASSWORD_RESET_URL", "https://nodes-web.maxigimenez.com.ar/passwordReset")}\"")
+        buildConfigField(
+            "String",
+            "TERMS_URL",
+            "\"${localProperties.getProperty("TERMS_URL", "https://nodes-web.maxigimenez.com.ar/eula")}\""
+        )
+        buildConfigField(
+            "String",
+            "PASSWORD_RESET_URL",
+            "\"${localProperties.getProperty("PASSWORD_RESET_URL", "https://nodes-web.maxigimenez.com.ar/passwordReset")}\""
+        )
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -76,52 +86,48 @@ android {
         compose = true
         buildConfig = true
     }
+    testOptions {
+        unitTests.isReturnDefaultValues = true
+    }
 }
 
 dependencies {
-
-    implementation("androidx.graphics:graphics-shapes:1.0.1")
-
-    implementation(libs.androidx.compose.runtime.livedata)
-    implementation(libs.androidx.compose.foundation)
-    implementation(libs.androidx.material3)
-    implementation(libs.androidx.appcompat)
-
-    val nav_version = "2.9.5"
-
-    implementation(platform("com.google.firebase:firebase-bom:34.3.0"))
-    implementation("com.google.firebase:firebase-analytics")
-    implementation("com.google.firebase:firebase-database")
-    implementation("com.google.firebase:firebase-auth")
-    implementation("com.google.firebase:firebase-firestore")
-    implementation("com.google.firebase:firebase-storage")
-    implementation("com.google.firebase:firebase-functions")
-    implementation("io.coil-kt:coil-compose:2.7.0")
-    implementation("com.google.firebase:firebase-messaging")
-
-    implementation("com.google.android.gms:play-services-auth:21.3.0")
-
-    implementation("androidx.lifecycle:lifecycle-process:2.8.3")
-
-    implementation("androidx.datastore:datastore-preferences:1.0.0")
-
-    implementation("androidx.navigation:navigation-compose:${nav_version}")
     implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.appcompat)
     implementation(libs.androidx.lifecycle.runtime.ktx)
-
+    implementation(libs.androidx.lifecycle.runtime.compose)
+    implementation(libs.androidx.lifecycle.process)
     implementation(libs.androidx.activity.compose)
+
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.compose.ui)
     implementation(libs.androidx.compose.ui.graphics)
     implementation(libs.androidx.compose.ui.tooling.preview)
+    implementation(libs.androidx.compose.foundation)
     implementation(libs.androidx.compose.material3)
-
-    implementation(libs.kotlinx.coroutines.play.services)
-
     implementation(libs.androidx.compose.material.icons.extended)
-    implementation("androidx.exifinterface:exifinterface:1.3.7")
+
+    implementation(libs.androidx.navigation.compose)
+    implementation(libs.androidx.datastore.preferences)
+    implementation(libs.androidx.exifinterface)
+
+    implementation(libs.hilt.android)
+    ksp(libs.hilt.compiler)
+    implementation(libs.androidx.hilt.navigation.compose)
+
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.auth)
+    implementation(libs.firebase.firestore)
+    implementation(libs.firebase.storage)
+    implementation(libs.firebase.functions)
+    implementation(libs.firebase.messaging)
+
+    implementation(libs.coil.compose)
+    implementation(libs.kotlinx.coroutines.play.services)
+    implementation(libs.kotlinx.serialization.json)
 
     testImplementation(libs.junit)
+    testImplementation(libs.kotlinx.coroutines.test)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(platform(libs.androidx.compose.bom))
