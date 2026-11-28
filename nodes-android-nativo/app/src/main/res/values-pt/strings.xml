@@ -4,8 +4,6 @@
     <string name="app_name">Nodes</string>
     <string name="default_version">v%1$s</string>
 
-    <string name="workspace_description">Meus Nós</string>
-
     <string name="common_email">E-mail</string>
     <string name="common_password">Senha</string>
     <string name="common_firstname">Nome</string>
@@ -17,8 +15,6 @@
     <string name="back">Voltar</string>
     <string name="gallery">Galeria</string>
     <string name="camera">Câmera</string>
-
-
     <string name="common_cancel">Cancelar</string>
 
     <string name="workspaces_empty_title">Seu espaço está vazio</string>
@@ -38,7 +34,6 @@
     <string name="join_workspace_dialog_title">Entrar em um Nó</string>
     <string name="join_workspace_dialog_label">Código de convite</string>
     <string name="join_workspace_dialog_confirm_button">Entrar</string>
-
 
     <string name="login_title">Entrar</string>
     <string name="login_subtitle">Complete com seus dados para entrar</string>
@@ -66,23 +61,14 @@
     <string name="bottom_nav_profile">Configurações</string>
     <string name="bottom_nav_profile_desc">Ver suas configurações</string>
 
-    <string name="home_title">NODES</string>
-    <string name="home_welcome_icon_desc">Boas-vindas</string>
     <string name="home_welcome_message">Olá, %1$s!</string>
     <string name="home_subtitle">Seu espaço para conectar ideias e equipes.</string>
     <string name="home_tips_header">Aproveite ao máximo o NODES</string>
-    <string name="home_tip_brainstorm_title">Dica: Brainstorming</string>
-    <string name="home_tip_brainstorm_desc">Crie um \'Nó\' apenas para ideias. Convide sua equipe e use as notas para anotar tudo sem filtros.</string>
-    <string name="home_tip_media_title">Recurso: Compartilhe Mídia</string>
-    <string name="home_tip_media_desc">Compartilhe imagens ou envie sua localização a qualquer momento.</string>
-    <string name="home_tip_reminders_title">Caso de Uso: Definir Lembretes</string>
-    <string name="home_tip_reminders_desc">Use um Nó para definir lembretes importantes para suas atividades.</string>
-    <string name="home_tip_private_title">Recurso: Notas Privadas</string>
-    <string name="home_tip_private_desc">Use um Nó de forma privada sem convidar ninguém, como seu diário pessoal, lista de compras ou rascunho de ideias.</string>
     <string name="home_footer_version">NODES %1$s</string>
     <string name="home_quick_action_create">Novo Nó</string>
     <string name="home_quick_action_join">Entrar</string>
     <string name="home_quick_action_private">Notas Privadas</string>
+    <string name="home_default_user_name">Usuário</string>
 
     <string name="home_feature_collab_title">Espaços Colaborativos</string>
     <string name="home_feature_collab_desc">Crie um Nó e compartilhe seu código de convite para colaborar em tempo real.</string>
@@ -97,7 +83,7 @@
     <string name="logout">Sair</string>
     <string name="delete_account">Excluir conta</string>
     <string name="delete_account_dialog_title">Confirmar exclusão de conta</string>
-    <string name="delete_account_dialog_message">Esta ação é irreversível. Todos os seus dados, incluyendo seus nós e perfil, serão excluídos. Tem certeza de que deseja continuar?</string>
+    <string name="delete_account_dialog_message">Esta ação é irreversível. Todos os seus dados, incluindo seus nós e perfil, serão excluídos. Tem certeza de que deseja continuar?</string>
     <string name="delete_account_success">Conta excluída com sucesso</string>
 
     <string name="profile_section">Meu Perfil</string>
@@ -115,6 +101,9 @@
     <string name="application_section">Aplicativo</string>
     <string name="application_description">Personalize o idioma, a aparência e o texto do aplicativo.</string>
     <string name="language">Idioma</string>
+    <string name="language_spanish">Espanhol</string>
+    <string name="language_english">Inglês</string>
+    <string name="language_portuguese">Português</string>
     <string name="theme">Tema do aplicativo</string>
     <string name="theme_system">Automático (Sistema)</string>
     <string name="theme_light">Claro</string>
@@ -126,11 +115,8 @@
 
     <string name="notifications_section">Notificações</string>
     <string name="notifications_description">Escolha quais alertas e lembretes você deseja receber.</string>
-    <string name="allow_notifications">Permitir notificações</string>
     <string name="allow_push_notifications">Notificações Push</string>
     <string name="allow_reminders_notifications">Lembretes</string>
-    <string name="allow_exact_alarms">Permitir alarmes exatos</string>
-    <string name="allow_exact_alarms_desc">Necessário para que os lembretes toquem na hora exata.</string>
 
     <string name="checklist_dialog_title">Criar nova lista</string>
     <string name="checklist_dialog_list_title_label">Título da lista</string>
@@ -158,9 +144,8 @@
     <string name="workspace_unauthenticated_error">Usuário não autenticado</string>
     <string name="workspace_load_data_error">Erro ao carregar dados</string>
 
-    <string name="profile_picture_update_success">Foto atualizada con sucesso</string>
+    <string name="profile_picture_update_success">Foto atualizada com sucesso</string>
     <string name="profile_data_update_success">Dados atualizados com sucesso</string>
-    <string name="profile_load_user_error">Erro ao carregar usuário: %1$s</string>
 
     <string name="auth_error_empty_fields">E-mail ou senha não podem estar vazios</string>
     <string name="auth_error_save_profile">Erro ao salvar perfil: %1$s</string>
@@ -196,7 +181,6 @@
     <string name="common_date_format_long">dd \'de\' MMMM \'de\' yyyy</string>
 
     <string name="workspace_detail_info_description">Informações do Nó</string>
-
     <string name="workspace_detail_image_process_error">Erro ao processar a imagem</string>
     <string name="workspace_detail_photo_process_error">Erro ao processar a foto</string>
     <string name="workspace_detail_camera_permission_denied">Permissão da câmera negada</string>
@@ -207,12 +191,10 @@
     <string name="workspace_detail_members_label">Membros (%1$d)</string>
     <string name="workspace_detail_change_picture_title">Mudar foto de perfil</string>
     <string name="workspace_detail_change_picture_prompt">De onde você quer selecionar a imagem?</string>
-
     <string name="workspace_detail_picture_description">Foto de perfil do nó</string>
     <string name="workspace_detail_no_image_description">Nó sem imagem</string>
 
     <string name="dialog_change_name_title">Digite um novo nome</string>
-
 
     <string name="workspaces_item_members_icon_description">Membros</string>
     <plurals name="workspaces_item_member_count">
@@ -223,10 +205,6 @@
     <string name="workspaces_item_image_description">Foto do nó</string>
     <string name="workspaces_item_no_image_description">Nó sem imagem</string>
 
-    <string name="create_message_dialog_title">Escrever uma nota</string>
-    <string name="create_message_dialog_label">Nota</string>
-
-
     <string name="chat_user_me">Eu</string>
     <string name="chat_fab_message">Nota</string>
     <string name="chat_fab_checklist">Lista</string>
@@ -234,17 +212,15 @@
     <string name="chat_fab_reminder">Alarme</string>
     <string name="chat_image_description">Imagem do chat</string>
     <string name="chat_category_label">Categoria</string>
-    <string name="chat_image_save_success">Imagem salvada</string>
+    <string name="chat_image_save_success">Imagem salva</string>
     <string name="chat_image_save_error">Erro ao salvar</string>
     <string name="chat_image_download_description">Baixar imagem</string>
     <string name="chat_image_load_error">Erro ao carregar imagem</string>
     <string name="chat_reminder_default_title">Lembrete</string>
     <string name="chat_reminder_invalid_time">Hora inválida</string>
     <string name="chat_reminder_alarm_icon_description">Alarme</string>
-    <string name="chat_reminder_date_format">EEE, dd \'de\' MMMM, HH:mm</string>
     <string name="chat_timestamp_format">HH:mm</string>
     <string name="chat_timestamp_placeholder">--:--</string>
-
 
     <string name="chat_anonymous_user">Anônimo</string>
     <string name="chat_add_image_title">Adicionar imagem</string>
@@ -261,12 +237,12 @@
     <string name="report_error">Erro ao enviar o relatório</string>
     <string name="block_user">Bloquear usuário</string>
     <string name="block_user_dialog_title">Confirmar bloqueio</string>
-    <string name="block_user_dialog_message">Tem certeza de que deseja bloquear este usuário? Você não verá mais as mensagens dele em nenhum Nodo.</string>
+    <string name="block_user_dialog_message">Tem certeza de que deseja bloquear este usuário? Você não verá mais as mensagens dele em nenhum Nó.</string>
     <string name="block_user_success">Usuário bloqueado</string>
     <string name="block_user_error">Erro ao bloquear usuário</string>
     <string name="unblock_user">Desbloquear usuário</string>
     <string name="unblock_user_dialog_title">Confirmar desbloqueio</string>
-    <string name="unblock_user_dialog_message">Tem certeza de que deseja desbloquear este usuário? Você voltará a ver as mensagens dele em todos os Nodos.</string>
+    <string name="unblock_user_dialog_message">Tem certeza de que deseja desbloquear este usuário? Você voltará a ver as mensagens dele em todos os Nós.</string>
     <string name="unblock_user_success">Usuário desbloqueado</string>
     <string name="unblock_user_error">Erro ao desbloquear usuário</string>
     <string name="chat_blocked_message">Mensagem oculta (Usuário bloqueado)</string>
@@ -292,4 +268,37 @@
     <string name="leave_node_warning_admin">ATENÇÃO! Você é um administrador. Se você sair deste Nó, ele será EXCLUÍDO PERMANENTEMENTE para todos os membros atuais.</string>
     <string name="leave_node_success">Você saiu do Nó</string>
     <string name="leave_node_error">Erro ao tentar sair do Nó</string>
+
+    <string name="note_color_default">Padrão</string>
+    <string name="note_color_coral">Coral</string>
+    <string name="note_color_peach">Pêssego</string>
+    <string name="note_color_sand">Areia</string>
+    <string name="note_color_mint">Menta</string>
+    <string name="note_color_sage">Sálvia</string>
+    <string name="note_color_fog">Névoa</string>
+    <string name="note_color_storm">Tempestade</string>
+    <string name="note_color_dusk">Lavanda</string>
+    <string name="note_color_blossom">Flor</string>
+    <string name="note_color_clay">Argila</string>
+    <string name="note_title_placeholder">Título</string>
+    <string name="note_body_placeholder">Nota</string>
+    <string name="note_status_new">Nova nota</string>
+    <string name="note_created_at">Criada %1$s</string>
+    <string name="note_edited_at">Editada %1$s</string>
+    <string name="note_created_by_author">Criada por %1$s</string>
+    <string name="note_edited_by_author">Criada por %1$s · Última edição: %2$s</string>
+    <string name="note_color_picker_desc">Alterar cor da nota</string>
+    <string name="note_action_bullet_desc">Inserir marcador</string>
+    <string name="note_action_undo">Desfazer</string>
+    <string name="note_action_redo">Refazer</string>
+    <string name="note_action_copy">Copiar nota</string>
+    <string name="note_action_share">Compartilhar nota</string>
+    <string name="note_copied_message">Nota copiada para a área de transferência</string>
+    <string name="note_share_chooser_title">Compartilhar nota</string>
+    <string name="note_remove_category_desc">Remover categoria</string>
+    <string name="note_clear_category">Remover</string>
+    <string name="note_delete_confirm_message">Tem certeza de que deseja excluir esta nota para todos os membros do Nó?</string>
+    <string name="note_option_edit">Editar nota</string>
+    <string name="note_option_change_color">Alterar cor</string>
+    <string name="note_update_error">Erro ao atualizar a nota</string>
 </resources>

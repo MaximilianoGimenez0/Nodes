@@ -4,8 +4,6 @@
     <string name="app_name">Nodes</string>
     <string name="default_version">v%1$s</string>
 
-    <string name="workspace_description">Mis nodos</string>
-
     <string name="common_email">Email</string>
     <string name="common_password">Contraseña</string>
     <string name="common_firstname">Nombre</string>
@@ -17,15 +15,11 @@
     <string name="back">Volver atrás</string>
     <string name="gallery">Galería</string>
     <string name="camera">Cámara</string>
-
     <string name="common_cancel">Cancelar</string>
 
     <string name="workspaces_empty_title">Tu espacio está vacío</string>
     <string name="workspaces_empty_subtitle">Parece que todavía no formás parte de ningún Nodo.</string>
     <string name="workspaces_empty_call_to_action">¡Creá tu primer Nodo para empezar a colaborar o unite a uno existente usando un código de invitación!</string>
-
-
-
 
     <string name="workspaces_fab_join_description">Unirse a un Nodo</string>
     <string name="workspaces_fab_join_text">Unirse</string>
@@ -67,23 +61,14 @@
     <string name="bottom_nav_profile">Configuración</string>
     <string name="bottom_nav_profile_desc">Ver tu configuración</string>
 
-    <string name="home_title">NODES</string>
-    <string name="home_welcome_icon_desc">Bienvenida</string>
     <string name="home_welcome_message">¡Hola, %1$s!</string>
     <string name="home_subtitle">Tu espacio para conectar ideas y equipos.</string>
     <string name="home_tips_header">Sácale provecho a NODES</string>
-    <string name="home_tip_brainstorm_title">Tip: Lluvia de Ideas</string>
-    <string name="home_tip_brainstorm_desc">Creá un \'Nodo\' solo para ideas. Invita a tu equipo y usen las notas para anotar todo sin filtros.</string>
-    <string name="home_tip_media_title">Feature: Comparte Multimedia</string>
-    <string name="home_tip_media_desc">Compartí imágenes o enviá tu ubicación en cualquier momento.</string>
-    <string name="home_tip_reminders_title">Caso de Uso: Establecer Recordatorios</string>
-    <string name="home_tip_reminders_desc">Usa un Nodo para establecer recordatorios importantes para tus actividades.</string>
-    <string name="home_tip_private_title">Feature: Notas Privadas</string>
-    <string name="home_tip_private_desc">Usa un Nodo de forma privada sin invitar a nadie, como tu diario personal, lista de compras o borrador de ideas.</string>
     <string name="home_footer_version">NODES %1$s</string>
     <string name="home_quick_action_create">Nuevo Nodo</string>
     <string name="home_quick_action_join">Unirse</string>
     <string name="home_quick_action_private">Notas Privadas</string>
+    <string name="home_default_user_name">Usuario</string>
 
     <string name="home_feature_collab_title">Espacios Colaborativos</string>
     <string name="home_feature_collab_desc">Crea un Nodo y comparte tu código de invitación para colaborar en tiempo real.</string>
@@ -104,8 +89,8 @@
     <string name="profile_section">Mi Perfil</string>
     <string name="profile_description">Tu nombre, apellido y correo asociados a esta cuenta.</string>
     <string name="profile_pic_desc">Foto de perfil</string>
-    <string name="name_label">Name</string>
-    <string name="name_lastname">Last Name</string>
+    <string name="name_label">Nombre</string>
+    <string name="name_lastname">Apellido</string>
     <string name="name_email">Email</string>
     <string name="profile_pic_change_desc">Cambiar foto de perfil</string>
     <string name="profile_pic_empty_desc">Perfil sin imagen</string>
@@ -115,6 +100,9 @@
     <string name="application_section">Aplicación</string>
     <string name="application_description">Personaliza el idioma, apariencia y texto de la app.</string>
     <string name="language">Idioma</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_english">Inglés</string>
+    <string name="language_portuguese">Portugués</string>
     <string name="theme">Tema de la aplicación</string>
     <string name="theme_system">Automático (Sistema)</string>
     <string name="theme_light">Claro</string>
@@ -126,11 +114,8 @@
 
     <string name="notifications_section">Notificaciones</string>
     <string name="notifications_description">Elige si quieres recibir alertas y recordatorios.</string>
-    <string name="allow_notifications">Permitir notificaciones</string>
     <string name="allow_push_notifications">Notificaciones Push</string>
     <string name="allow_reminders_notifications">Recordatorios</string>
-    <string name="allow_exact_alarms">Permitir alarmas exactas</string>
-    <string name="allow_exact_alarms_desc">Requerido para que los recordatorios suenen a la hora exacta.</string>
 
     <string name="checklist_dialog_title">Crear nueva lista</string>
     <string name="checklist_dialog_list_title_label">Título de la lista</string>
@@ -139,7 +124,7 @@
     <string name="checklist_dialog_add_item_desc">Añadir ítem</string>
 
     <string name="error_image">Error con la imagen</string>
-    <string name="permission_camera_denied">Permiso de cámara denado</string>
+    <string name="permission_camera_denied">Permiso de cámara denegado</string>
 
     <string name="workspace_join_success">¡Te has unido al nodo!</string>
     <string name="workspace_join_error">Error: No se pudo unir al nodo</string>
@@ -160,7 +145,6 @@
 
     <string name="profile_picture_update_success">Foto actualizada correctamente</string>
     <string name="profile_data_update_success">Datos actualizados correctamente</string>
-    <string name="profile_load_user_error">Error al cargar usuario: %1$s</string>
 
     <string name="auth_error_empty_fields">El email o la contraseña no pueden estar vacíos</string>
     <string name="auth_error_save_profile">Error al guardar perfil: %1$s</string>
@@ -182,7 +166,6 @@
     <string name="validation_password_too_short">Mínimo 6 caracteres</string>
     <string name="validation_field_required">Este campo es obligatorio</string>
 
-
     <string name="common_loading">Cargando...</string>
     <string name="common_back">Volver atrás</string>
     <string name="common_not_available">N/A</string>
@@ -197,7 +180,6 @@
     <string name="common_date_format_long">dd \'de\' MMMM \'de\' yyyy</string>
 
     <string name="workspace_detail_info_description">Información del Nodo</string>
-
     <string name="workspace_detail_image_process_error">Error al procesar la imagen</string>
     <string name="workspace_detail_photo_process_error">Error al procesar la foto</string>
     <string name="workspace_detail_camera_permission_denied">Permiso de cámara denegado</string>
@@ -208,7 +190,6 @@
     <string name="workspace_detail_members_label">Miembros (%1$d)</string>
     <string name="workspace_detail_change_picture_title">Cambiar foto de perfil</string>
     <string name="workspace_detail_change_picture_prompt">¿Desde dónde quieres seleccionar la imagen?</string>
-
     <string name="workspace_detail_picture_description">Foto de perfil del Nodo</string>
     <string name="workspace_detail_no_image_description">Nodo sin imagen</string>
 
@@ -221,11 +202,7 @@
     </plurals>
 
     <string name="workspaces_item_image_description">Foto del nodo</string>
-    <string name="workspaces_item_no_image_description">nodo sin imagen</string>
-
-    <string name="create_message_dialog_title">Escribir una nota</string>
-    <string name="create_message_dialog_label">Nota</string>
-
+    <string name="workspaces_item_no_image_description">Nodo sin imagen</string>
 
     <string name="chat_user_me">Yo</string>
     <string name="chat_fab_message">Nota</string>
@@ -241,7 +218,6 @@
     <string name="chat_reminder_default_title">Recordatorio</string>
     <string name="chat_reminder_invalid_time">Hora no válida</string>
     <string name="chat_reminder_alarm_icon_description">Alarma</string>
-    <string name="chat_reminder_date_format">EEE dd \'de\' MMMM, HH:mm</string>
     <string name="chat_timestamp_format">HH:mm</string>
     <string name="chat_timestamp_placeholder">--:--</string>
 
@@ -291,4 +267,37 @@
     <string name="leave_node_warning_admin">¡ATENCIÓN! Eres administrador. Si sales de este Nodo, el mismo se ELIMINARÁ PERMANENTEMENTE para todos los miembros actuales.</string>
     <string name="leave_node_success">Has salido del Nodo</string>
     <string name="leave_node_error">Error al intentar salir del Nodo</string>
+
+    <string name="note_color_default">Predeterminado</string>
+    <string name="note_color_coral">Coral</string>
+    <string name="note_color_peach">Durazno</string>
+    <string name="note_color_sand">Arena</string>
+    <string name="note_color_mint">Menta</string>
+    <string name="note_color_sage">Salvia</string>
+    <string name="note_color_fog">Niebla</string>
+    <string name="note_color_storm">Tormenta</string>
+    <string name="note_color_dusk">Lavanda</string>
+    <string name="note_color_blossom">Flor</string>
+    <string name="note_color_clay">Arcilla</string>
+    <string name="note_title_placeholder">Título</string>
+    <string name="note_body_placeholder">Escribir una nota...</string>
+    <string name="note_status_new">Nueva nota</string>
+    <string name="note_created_at">Creada %1$s</string>
+    <string name="note_edited_at">Editada %1$s</string>
+    <string name="note_created_by_author">Creada por %1$s</string>
+    <string name="note_edited_by_author">Creada por %1$s · Última edición: %2$s</string>
+    <string name="note_color_picker_desc">Cambiar color de la nota</string>
+    <string name="note_action_bullet_desc">Insertar viñeta</string>
+    <string name="note_action_undo">Deshacer</string>
+    <string name="note_action_redo">Rehacer</string>
+    <string name="note_action_copy">Copiar nota</string>
+    <string name="note_action_share">Compartir nota</string>
+    <string name="note_copied_message">Nota copiada al portapapeles</string>
+    <string name="note_share_chooser_title">Compartir nota</string>
+    <string name="note_remove_category_desc">Quitar categoría</string>
+    <string name="note_clear_category">Quitar</string>
+    <string name="note_delete_confirm_message">¿Seguro que querés eliminar esta nota para todos los miembros del Nodo?</string>
+    <string name="note_option_edit">Editar nota</string>
+    <string name="note_option_change_color">Cambiar color</string>
+    <string name="note_update_error">Error al actualizar la nota</string>
 </resources>
